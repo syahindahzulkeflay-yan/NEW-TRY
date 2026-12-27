@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=0">
+    <title>Hyperlink,List,Table</title>
+
+
+<style>
+
+        html {
+            scroll-behavior: smooth;
+            }
+
+        h1 {
+            background-color: lightblue;
+            color: black;
+            text-align: center;
+            border: 2px dotted black;
+        }
+
+        header {
+            background-color:lightpink;
+            padding: 5px;
+            text-align: center;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a:hover  {
+            text-decoration-thickness: 2px;
+        }
+
+        .checklist {
+            padding-inline-start: 3rea;
+            line-height: 1.5;
+            font-weight: bold;
+        }
+
+        .checklist li::marker {
+            color: hotpink;
+        }
+
+        .title2 {
+            background-color: lightgreen;
+            color: black;
+            text-align: center;
+            margin: 20px;
+            font-weight: bold;
+        }
+
+        .title3 {
+            text-align: justify;
+            font-weight: bold;
+            color: darkblue;
+        }
+        footer{
+                background-color: lightpink;
+                text-align: center;
+            }
+
+          
+</style>
+
+</head>
+
+<body>
+    <h1> UniMart</h1>
+    <header>
+        <div class="container">
+                <h2>UniMart Stock Management</h2>
+                <nav aria-label="Main Navigation">
+                    <a href="">Homepage</a>
+                    <a href="Collection1">Product & Prices </a>
+                    <a href="Collection2"> Stock Inventory List</a>
+                    <a href="Collection3"> Stock Management- Bag</a>
+
+                </nav>
+            </div>
+    </header>
+</body>
+
+<body>
+
+    <h1>Product & Prices</h1>
+
+    <p>The following is the list of the item sell in Unimart Mini Shop</p>
+
+    <ul>
+        <li>Bag</li>
+        <li>Pen</li>
+        <li>Water Bottle</li>
+        <li>Notebook</li>
+        <li>Snack</li>
+    </ul>
+
+    <p>List of Brand Used </p>
+
+    <ol>
+        <li>Puma</li>
+        <li>Pilot</li>
+        <li>Stanley</li>
+        <li>Muji</li>
+        <li>Munchy's</li>
+    </ol>
+
+    <h1> Description of The Brand</h1>
+
+    <p class="title2"> Bag </p>
+        <dl class="title3">Puma</dl>
+            <dt>a global sports and lifestyle brand that designs, manufactures, and sells athletic and casual footwear, apparel, and accessories
+            </dt>
+            <dd>backpack, sports bag, duffel, waist bag, tote, or crossbody bag made by the athletic and lifestyle brand PUMA</dd>
+
+    <p class="title2"> Pen </p>
+        <dl class="title3">Pilot</dl>
+            <dt>a major Japanese manufacturer of writing instruments, founded in Tokyo in 1918 by Ryosuke Namiki and Masao Wada</dt>
+            <dd>gel pens, liquid ink rollerballs, ballpoint pens, erasable pens, fountain pens, and calligraphy/fineliner pens</dd>    
+
+    <p class="title2"> Water Bottle </p>
+        <dl class="title3">Stanley</dl>
+            <dt>a drinkware and outdoor gear brand famous for its vacuum-insulated stainless steel bottles and Quencher tumblers</dt>
+            <dd>tumblers, water bottles, mugs, and flasks</dd>
+
+    <p class="title2"> Notebook </p>
+        <dl class="title3">Muji</dl>
+            <dt>a Japanese retail brand founded in 1980 that sells simple, functional, and unbranded everyday essentials</dt>
+            <dd>minimalist notebooks, planners, and loose-leaf paper</dd>
+
+    <p class="title2"> Snack </p>
+        <dl class="title3">Munchy's</dl>
+            <dt> a popular Malaysia-based snack food manufacturer known for producing biscuits, crackers, cookies, and wafers.</dt>
+            <dd>biscuits, crackers, wafers, and cookies</dd>
+
+    <footer>
+        <div class="container2">
+        <p> cap Angin Ayam SDN BHD 2026 </p>
+    </div>
+
+    </footer>
+    
+</body>
+</html>

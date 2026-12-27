@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=0">
+    <title>Hyperlink,List,Table</title>
+
+
+<style>
+
+        html {
+            scroll-behavior: smooth;
+            }
+
+        h1 {
+            background-color: lightblue;
+            color: black;
+            text-align: center;
+            border: 2px dotted black;
+        }
+
+        header {
+            background-color:lightpink;
+            padding: 5px;
+            text-align: center;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            padding: 10px;
+        }
+
+        nav a {
+            text-decoration-thickness: 5px;
+        }
+
+        figure {
+                float: left;
+                width: 300px;
+                margin: 0 15px 10px 0;
+            }
+
+            .img{
+                width: 100%;
+                height: 300px;
+                object-fit: cover;
+                display: block;
+                margin: 0;
+            }
+
+            figcaption {
+                text-align: left;
+                font-size: 14px;
+                font-style: italic;
+                padding-top: 5px;
+                text-align: center;
+            }
+
+            h3 {
+                text-align: center;
+                font-size: 20px;
+            }
+
+            .content {
+                text-align: justify;
+                font-size: 20px;
+                padding: 0 10px 20px 0;
+            }
+
+            figure {
+                float: left;
+                width: 300px;
+                margin: 0 15px 10px 0;
+            }
+
+            th, td {
+                border: 1px solid purple;
+                padding: 20px;
+            }
+
+            footer{
+                background-color: lightpink;
+                text-align: center;
+            }
+</style>
+
+</head>
+
+<body>
+    <h1> UniMart</h1>
+    <header>
+        <div class="container">
+                <h2>UniMart Stock Management</h2>
+                <nav aria-label="Main Navigation">
+                    <a href="#about">Homepage</a>
+                    <a href="">Product & Prices </a>
+                    <a href=""> Stock Inventory List</a>
+                    <a href=""> Stock Management- Bag</a>
+
+                </nav>
+            </div>
+    </header>
+</body>
+
+
+<body>
+
+    <section id="about">
+        <h2> About Shop</h2>
+        <figure>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtIsM_afbFEWaSjoEVnAeXOnm2rl9WiZOw4Tnjxo4Ehg&s=10" alt="Unimart" class="img">
+        <figcaption>UNIMART MINI</figcaption>
+    </figure>
+
+
+    <p class="content">UniMart ialah sebuah organisasi peruncitan kecil yang memberi tumpuan kepada penyediaan pelbagai produk keperluan harian dengan harga yang berpatutan. Kami hadir dengan matlamat utama untuk menjadikan aktiviti membeli-belah lebih mudah, lebih selesa, dan lebih cekap, terutamanya bagi para pelajar serta komuniti setempat di sekeliling kami.</p>
+
+    <p class="content">Sebagai sebuah kedai runcit yang berkembang daripada keperluan komuniti, UniMart memahami bahawa keperluan harian tidak semestinya mahal. Oleh itu, kami komited untuk menawarkan pelbagai pilihan produk—bermula daripada barangan keperluan asas, makanan ringan, minuman, kelengkapan mandi, alat tulis, hinggalah barangan keperluan rumah tangga yang lain—dengan harga yang mesra poket namun tetap menjaga kualiti.</p>
+
+    <p class="content">Kami percaya bahawa membeli-belah seharusnya tidak menjadi beban, sebaliknya satu pengalaman yang menyeronokkan dan praktikal. Dengan lokasi yang mudah dikunjungi, perkhidmatan yang mesra, serta suasana kedai yang bersih dan tersusun rapi, UniMart berusaha untuk menjadi pilihan utama bagi pelajar yang memerlukan keperluan pantas di celah-celah aktiviti kuliah, mahupun bagi penduduk setempat yang ingin membeli-belah tanpa perlu pergi jauh atau mengeluarkan kos yang besar.</p>
+
+</section>
+
+    <h3> List of Product in Unimart Mini</h3>
+
+    <table border="2">
+        <tr>
+            <th> List of Bag</th>
+            <th> List of Pen</th>
+        </tr>
+
+        <tr>
+            <td> Boboiboy</td>
+            <td> Black</td>
+
+        </tr>
+
+            <tr>
+                <td> Frozen</td>
+                <td> Blue</td>
+
+            </tr>
+
+                <tr>
+                    <td> Ejen Ali</td>
+                    <td> Red</td>
+
+                </tr>
+
+                        <tr>
+                            <td> Rapunzel</td>
+                            <td> Purple</td>
+                         </tr>
+
+                                 <tr>
+                                    <td> Ben 10 </td>
+                                    <td> Green</td>
+                                 </tr>
+    </table>
+
+
+    <footer>
+        <div class="Container2">
+        <p> cap Angin Ayam SDN BHD 2026 </p>
+    </div>
+
+    </footer>
+
+</body>
+</html>
